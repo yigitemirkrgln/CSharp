@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\bin\Debug\KargoUygulamasi.exe.config
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\bin\Debug\KargoUygulamasi.exe
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\bin\Debug\KargoUygulamasi.pdb
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.Form1.resources
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.exe
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\KargoUygulamasi\obj\Debug\KargoUygulamasi.pdb

@@ -1,0 +1,11 @@
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\bin\Debug\OkulOgrenci.exe.config
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\bin\Debug\OkulOgrenci.exe
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\bin\Debug\OkulOgrenci.pdb
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.Forms.HesapForm.resources
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.Forms.LoginForm.resources
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.exe
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\OkulOgrenci\obj\Debug\OkulOgrenci.pdb
