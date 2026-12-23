@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\bin\Debug\BiletSatis.exe.config
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\bin\Debug\BiletSatis.exe
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\bin\Debug\BiletSatis.pdb
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.Form1.resources
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.exe
+C:\Users\Bilisim\Desktop\22 Aralık Yiğit\BiletSatis\obj\Debug\BiletSatis.pdb

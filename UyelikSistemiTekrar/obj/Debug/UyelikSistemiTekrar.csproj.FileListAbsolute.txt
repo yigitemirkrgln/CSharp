@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\bin\Debug\UyelikSistemi.exe.config
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\bin\Debug\UyelikSistemi.exe
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\bin\Debug\UyelikSistemi.pdb
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemiTekrar.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemi.Form1.resources
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemi.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemiTekrar.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemiTekrar.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemi.exe
+C:\Users\Bilisim\Desktop\23 Aralık Yiğit\UyelikSistemiTekrar\obj\Debug\UyelikSistemi.pdb
