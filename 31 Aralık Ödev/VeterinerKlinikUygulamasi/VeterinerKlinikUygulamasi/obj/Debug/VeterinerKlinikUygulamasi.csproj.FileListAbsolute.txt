@@ -1,0 +1,10 @@
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\bin\Debug\VeterinerKlinikUygulamasi.exe.config
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\bin\Debug\VeterinerKlinikUygulamasi.exe
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\bin\Debug\VeterinerKlinikUygulamasi.pdb
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.csproj.AssemblyReference.cache
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.Form1.resources
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.Properties.Resources.resources
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.csproj.GenerateResource.cache
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.csproj.CoreCompileInputs.cache
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.exe
+C:\Users\yigit\OneDrive\Masaüstü\Projeler\C# Projeler\VeterinerKlinikUygulamasi\VeterinerKlinikUygulamasi\obj\Debug\VeterinerKlinikUygulamasi.pdb
